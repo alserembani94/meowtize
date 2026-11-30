@@ -6,7 +6,7 @@ Research goes into real protocol detail for learning. The implementation stays s
 
 | # | Module | Status |
 |---|---|---|
-| 1 | The ecosystem: advertisers, publishers, ad servers, networks, exchanges, SSPs, DSPs, and where AdSense sits | Not started |
+| 1 | [The ecosystem](01-ecosystem.md): advertisers, publishers, ad servers, networks, exchanges, SSPs, DSPs, and where AdSense sits | In review |
 | 2 | The life of an ad request: tag → request → selection → response → render → tracking | Not started |
 | 3 | The inventory model: publishers, properties, ad units, standard sizes | Not started |
 | 4 | Ad selection: eligibility, targeting, priority, weighting, frequency capping, pacing | Not started |
